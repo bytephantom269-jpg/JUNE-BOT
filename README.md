@@ -65,3 +65,4 @@
 # June-Ultra
 # june-alpha
 # JUNE-BOT
+# JUNE-BOT
